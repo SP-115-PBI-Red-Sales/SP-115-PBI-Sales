@@ -5,7 +5,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SP-115 Red PBI Sales</title>
+
 <style>
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     background: #f5f2f8;
@@ -13,56 +18,103 @@ body {
     margin: 0;
     text-align: center;
 }
+
 header {
-    background: #492d70;
+    background: linear-gradient(135deg, #39265e, #8050b5);
     color: white;
-    padding: 20px;
+    padding: 18px;
 }
-h1 { margin: 5px; }
+
+h1 {
+    margin: 5px;
+    font-size: 32px;
+}
+
+h2 {
+    margin: 10px 0;
+    font-size: 21px;
+}
+
+header p {
+    margin: 8px;
+    font-size: 14px;
+}
+
 main {
-    max-width: 1000px;
+    max-width: 1100px;
     margin: auto;
-    padding: 15px;
+    padding: 12px;
 }
+
+.description {
+    max-width: 850px;
+    margin: 10px auto;
+    line-height: 1.5;
+}
+
 .team, .stats, .links {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 10px;
 }
+
 .member {
-    padding: 10px 30px;
+    padding: 8px 30px;
 }
+
 .member img {
-    width: 100px;
-    height: 100px;
+    width: 90px;
+    height: 90px;
     object-fit: cover;
     border-radius: 50%;
+    border: 3px solid #8050b5;
 }
+
+.member h3 {
+    margin: 5px 0;
+    font-size: 17px;
+}
+
+.member p {
+    margin: 4px;
+    font-size: 14px;
+}
+
 .stat {
     background: #e8dcf5;
-    padding: 12px 25px;
+    padding: 10px 25px;
     border-radius: 8px;
+    min-width: 150px;
 }
+
 .stat strong {
-    font-size: 24px;
+    font-size: 25px;
     color: #492d70;
 }
+
 a {
     display: inline-block;
     background: #492d70;
     color: white;
-    padding: 12px 18px;
+    padding: 11px 17px;
     border-radius: 6px;
     text-decoration: none;
+    font-size: 14px;
 }
-a:hover { background: #7951a8; }
+
+a:hover {
+    background: #8050b5;
+}
+
 footer {
     padding: 15px;
     font-size: 12px;
+    color: #666;
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -74,64 +126,110 @@ footer {
 </header>
 
 <main>
-<p>Our senior capstone project transforms raw sales
-data into meaningful business insights using
-Microsoft Power BI, Power Query, DAX, and
-interactive visualizations.</p>
+
+<p class="description">
+Our senior capstone project transforms raw sales data
+into meaningful business insights using Microsoft
+Power BI, Power Query, DAX, and interactive
+data visualizations.
+</p>
 
 <div class="team">
+
     <div class="member">
-        <img src="Zara.jpg" alt="Zara Ndiaye">
+        <img src="Zara.png" alt="Zara Ndiaye">
         <h3>Zara Ndiaye</h3>
         <p>Documenter</p>
     </div>
+
     <div class="member">
-        <img src="Yomoye.jpg" alt="Yomoye Oyewole">
+        <img src="Yomoye.png" alt="Yomoye Oyewole">
         <h3>Yomoye Oyewole</h3>
         <p>Team Leader / Developer</p>
     </div>
+
 </div>
 
+<h2>Dashboard Results</h2>
+
 <div class="stats">
+
     <div class="stat">
-        <strong>10.03M</strong><br>Total Revenue
+        <strong>10.03M</strong><br>
+        Total Revenue
     </div>
+
     <div class="stat">
-        <strong>307</strong><br>Total Orders
+        <strong>307</strong><br>
+        Total Orders
     </div>
+
     <div class="stat">
-        <strong>99K</strong><br>Total Quantity
+        <strong>99K</strong><br>
+        Total Quantity
     </div>
+
     <div class="stat">
-        <strong>92</strong><br>Total Customers
+        <strong>92</strong><br>
+        Total Customers
     </div>
+
 </div>
 
 <h2>Project Documentation</h2>
 
 <div class="links">
-    <a href="FinalReport.pdf">Final Report</a>
-    <a href="ProjectPlan.pdf">Project Plan</a>
-    <a href="SRS.pdf">Requirements</a>
-    <a href="SDD.pdf">System Design</a>
-    <a href="Development.pdf">Development</a>
-    <a href="STP-STR.pdf">Testing</a>
-    <a href="FinalPresentation.pdf">Presentation Slides</a>
+
+    <a href="FinalReport.pdf" target="_blank">
+        Final Report
+    </a>
+
+    <a href="ProjectPlan.pdf" target="_blank">
+        Project Plan
+    </a>
+
+    <a href="SRS.pdf" target="_blank">
+        Requirements (SRS)
+    </a>
+
+    <a href="SDD.pdf" target="_blank">
+        System Design (SDD)
+    </a>
+
+    <a href="Development.pdf" target="_blank">
+        Development
+    </a>
+
+    <a href="STP-STR.pdf" target="_blank">
+        Testing (STP/STR)
+    </a>
+
+    <a href="FinalPresentation.pdf" target="_blank">
+        Final Presentation
+    </a>
+
 </div>
 
 <h2>Project Resources</h2>
 
 <div class="links">
-    <a href="https://github.com/SP-115-PBI-Red-Sales/SP-115-PBI-Sales">
+
+    <a href="https://github.com/SP-115-PBI-Red-Sales/SP-115-PBI-Sales"
+       target="_blank">
         GitHub Repository
     </a>
-    <!-- Add YouTube video and approved Power BI links here -->
+
+    <!-- Add final YouTube video link here -->
+
+    <!-- Add approved Power BI dashboard link here -->
+
 </div>
 
 </main>
 
 <footer>
-    SP-115 Red PBI Sales | Senior Capstone Project | 2026
+SP-115 Red PBI Sales | Senior Capstone Project |
+Kennesaw State University | Fall 2026
 </footer>
 
 </body>
